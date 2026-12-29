@@ -20,7 +20,7 @@ tags:
 | Filosofia | Filosofia antiga |
 | Vestibular | Revisão dos erros e organização dos conteúdos prioritários |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Consolidar técnica e mobilidade |
 
 ## Livro obrigatório
 

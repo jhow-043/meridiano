@@ -20,7 +20,7 @@ tags:
 | Filosofia | Dialética e materialismo |
 | Vestibular | Provas anteriores da UEL e acompanhamento do edital |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Explorar progressões adequadas de habilidades |
 
 ## Livro obrigatório
 

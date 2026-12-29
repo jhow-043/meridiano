@@ -26,7 +26,7 @@ Construir um ano intelectualmente rico, preservar o prazer no consumo cultural, 
 | Tecnologia | 4 horas por semana (sugestão) | Horas de estudo e projetos |
 | Filosofia | 2 horas por semana (sugestão) | Horas e reflexões |
 | Vestibular | UEL como base; ENEM como rota complementar | Questões, redações, simulados e revisão das obras |
-| Treino | 4–5 dias por semana (sugestão a validar) | Sessões realizadas e descanso |
+| Treino | Calistenia e mobilidade em casa e na pracinha (4 + 1 sessões semanais sugeridas) | Consistência, progressões e descanso |
 
 ## Limites
 

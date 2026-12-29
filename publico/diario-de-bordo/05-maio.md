@@ -20,7 +20,7 @@ tags:
 | Filosofia | Filosofia moderna |
 | Vestibular | Matemática, ciências da natureza e redação |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Consolidar progressões de força |
 
 ## Livro obrigatório
 

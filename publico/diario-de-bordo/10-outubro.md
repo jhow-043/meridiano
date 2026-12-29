@@ -20,7 +20,7 @@ tags:
 | Filosofia | Revisão para o vestibular |
 | Vestibular | Revisão final e provas da UEL |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Preservar mobilidade e adaptar frequência à reta final do vestibular |
 
 ## Livro obrigatório
 

@@ -20,7 +20,7 @@ tags:
 | Filosofia | Filosofia latino-americana |
 | Vestibular | Fechamento e avaliação do ciclo |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Revisar evolução e planejar a continuidade |
 
 ## Livro obrigatório
 

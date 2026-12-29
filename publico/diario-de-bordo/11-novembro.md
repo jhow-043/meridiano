@@ -20,7 +20,7 @@ tags:
 | Filosofia | Filosofia contemporânea |
 | Vestibular | Etapas aplicáveis da UEL e ENEM conforme o calendário oficial |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Retomar ou consolidar progressões conforme disponibilidade |
 
 ## Livro obrigatório
 

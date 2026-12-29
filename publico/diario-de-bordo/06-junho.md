@@ -20,7 +20,7 @@ tags:
 | Filosofia | Iluminismo e pensamento crítico |
 | Vestibular | Revisão geral e avaliação do semestre |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Revisar técnica, mobilidade e evolução do semestre |
 
 ## Livro obrigatório
 

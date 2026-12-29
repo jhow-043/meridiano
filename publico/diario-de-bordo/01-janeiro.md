@@ -20,7 +20,7 @@ tags:
 | Filosofia | Fundamentos do pensamento filosófico |
 | Vestibular | Diagnóstico com prova anterior da UEL e redação |
 | Cultura | Pokémon Emerald — primeiro jogo, sem prazo de conclusão |
-| Treino | A definir |
+| Treino | Avaliar nível inicial e iniciar fundamentos |
 
 ## Livro obrigatório
 

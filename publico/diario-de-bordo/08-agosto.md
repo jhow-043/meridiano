@@ -20,7 +20,7 @@ tags:
 | Filosofia | Crítica da existência e da moral |
 | Vestibular | Conclusão das obras obrigatórias e análise de AmarElo |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Desenvolver controle corporal e estabilidade |
 
 ## Livro obrigatório
 

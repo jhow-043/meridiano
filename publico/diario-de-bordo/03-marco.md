@@ -20,7 +20,7 @@ tags:
 | Filosofia | A arte de viver |
 | Vestibular | Linguagens, interpretação, matemática e redação |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Revisar fundamentos e consistência |
 
 ## Livro obrigatório
 

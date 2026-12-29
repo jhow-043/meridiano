@@ -20,7 +20,7 @@ tags:
 | Filosofia | Filosofia medieval |
 | Vestibular | Ciências humanas e da natureza; reforço das dificuldades |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Desenvolver força relativa e estabilidade |
 
 ## Livro obrigatório
 

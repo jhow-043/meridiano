@@ -20,7 +20,7 @@ tags:
 | Filosofia | Existencialismo e absurdo |
 | Vestibular | Revisão das obras, simulados UEL e prática do formato ENEM |
 | Cultura | Livre |
-| Treino | A definir |
+| Treino | Manter consistência e ajustar carga ao vestibular |
 
 ## Livro obrigatório
 
