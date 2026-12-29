@@ -19,7 +19,7 @@ tags:
 | Tecnologia | Arquitetura de computadores |
 | Filosofia | Fundamentos do pensamento filosófico |
 | Vestibular | A definir |
-| Cultura | Livre |
+| Cultura | Pokémon Emerald — primeiro jogo, sem prazo de conclusão |
 | Treino | A definir |
 
 ## Livro obrigatório
@@ -40,6 +40,7 @@ tags:
 | Jogo | — | — | — |
 | Série | — | — | — |
 | Anime | — | — | — |
+| Mangá | — | — | — |
 | Álbum | — | — | — |
 
 Acrescente quantas linhas desejar.

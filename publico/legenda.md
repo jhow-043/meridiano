@@ -48,6 +48,8 @@ O mês em que a atividade é concluída é o mês em que ela será registrada. O
 - Jogo: objetivo de conclusão definido por mim, sem exigir 100% das conquistas.
 - Filme: assistido integralmente.
 - Série/anime: temporada ou obra definida, identificada no registro.
+- Mangá: volume, arco ou obra integral concluída, com identificação do recorte; não substitui o livro obrigatório do mês.
+- Revisita: registrar a experiência sem tratá-la como primeiro contato.
 - Álbum: audição integral; singles registrados à parte se houver interesse.
 
 O acervo cultural e as análises definitivas podem seguir para o pour-soi. Este vault acompanha o processo e o ano.

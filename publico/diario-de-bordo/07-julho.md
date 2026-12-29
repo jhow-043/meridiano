@@ -40,6 +40,7 @@ tags:
 | Jogo | — | — | — |
 | Série | — | — | — |
 | Anime | — | — | — |
+| Mangá | — | — | — |
 | Álbum | — | — | — |
 
 Acrescente quantas linhas desejar.

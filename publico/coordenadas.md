@@ -18,10 +18,11 @@ Construir um ano intelectualmente rico, preservar o prazer no consumo cultural, 
 | Área | Compromisso / proposta | Indicador |
 |---|---|---|
 | Literatura | 1 livro completo em cada mês (confirmado) | 12 meses cumpridos |
-| Cinema | 2–4 filmes por mês (sugestão) | Obras concluídas |
-| Música | 4 álbuns por mês (sugestão) | Álbuns ouvidos integralmente |
-| Jogos | 4–6 jogos no ano (sugestão) | Jogos concluídos |
+| Cinema | Catálogo inicial de 24 filmes, sem prazo | Obras concluídas |
+| Música | Catálogo inicial de 36 álbuns, sem mínimo mensal | Álbuns ouvidos integralmente |
+| Jogos | Catálogo inicial de 11 jogos, sem prazo | Jogos concluídos |
 | Séries e animes | Alternância conforme vontade | Temporadas ou obras concluídas |
+| Mangás | Vagabond como prioridade, sem prazo | Volumes, arcos ou obras concluídos |
 | Tecnologia | 4 horas por semana (sugestão) | Horas de estudo e projetos |
 | Filosofia | 2 horas por semana (sugestão) | Horas e reflexões |
 | Vestibular | Preparação progressiva | Leituras oficiais, exercícios e revisões |
