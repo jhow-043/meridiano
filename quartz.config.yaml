@@ -18,7 +18,7 @@ configuration:
     colors:
       lightMode:
         light: "#ECE6D7"
-        lightgray: "#D3CBBA""
+        lightgray: "#D3CBBA"
         gray: "#9B9482"
         darkgray: "#34372D"
         dark: "#202820"
