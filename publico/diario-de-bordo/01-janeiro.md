@@ -25,8 +25,9 @@ tags:
 ## Livro obrigatório
 
 - [ ] Concluir pelo menos um livro neste mês
-- Título: Já escolhido — informar título e autor
-- Autor: —
+- Título: Doze contos peregrinos
+- Autor: Gabriel García Márquez
+- Origem: Pessoal
 - Data de conclusão: —
 - Reflexão: —
 

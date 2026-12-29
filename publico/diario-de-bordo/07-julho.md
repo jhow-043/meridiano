@@ -25,8 +25,9 @@ tags:
 ## Livro obrigatório
 
 - [ ] Concluir pelo menos um livro neste mês
-- Título: A definir
-- Autor: —
+- Título: Cartas chilenas
+- Autor: Tomás Antônio Gonzaga
+- Origem: Vestibular UEL 2028
 - Data de conclusão: —
 - Reflexão: —
 

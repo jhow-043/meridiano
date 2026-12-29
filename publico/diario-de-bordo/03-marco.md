@@ -25,8 +25,9 @@ tags:
 ## Livro obrigatório
 
 - [ ] Concluir pelo menos um livro neste mês
-- Título: A definir
-- Autor: —
+- Título: Úrsula
+- Autor: Maria Firmina dos Reis
+- Origem: Vestibular UEL 2028
 - Data de conclusão: —
 - Reflexão: —
 
