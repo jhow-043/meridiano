@@ -1,0 +1,6 @@
+extends: default
+
+configuration:
+  pageTitle: "O Meridiano de Jhow"
+  baseUrl: jhow-043.github.io/meridiano
+  locale: pt-BR
