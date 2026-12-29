@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Automação e integração |
 | Filosofia | Filosofia latino-americana |
-| Vestibular | A definir |
+| Vestibular | Fechamento e avaliação do ciclo |
 | Cultura | Livre |
 | Treino | A definir |
 

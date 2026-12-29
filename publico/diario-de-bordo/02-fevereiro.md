@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Sistemas operacionais |
 | Filosofia | Filosofia antiga |
-| Vestibular | A definir |
+| Vestibular | Revisão dos erros e organização dos conteúdos prioritários |
 | Cultura | Livre |
 | Treino | A definir |
 

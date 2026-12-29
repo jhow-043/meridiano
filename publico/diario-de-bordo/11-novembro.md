@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Inteligência artificial |
 | Filosofia | Filosofia contemporânea |
-| Vestibular | A definir |
+| Vestibular | Etapas aplicáveis da UEL e ENEM conforme o calendário oficial |
 | Cultura | Livre |
 | Treino | A definir |
 

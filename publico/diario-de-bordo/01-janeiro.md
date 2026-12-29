@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Arquitetura de computadores |
 | Filosofia | Fundamentos do pensamento filosófico |
-| Vestibular | A definir |
+| Vestibular | Diagnóstico com prova anterior da UEL e redação |
 | Cultura | Pokémon Emerald — primeiro jogo, sem prazo de conclusão |
 | Treino | A definir |
 

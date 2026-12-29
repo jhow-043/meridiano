@@ -13,21 +13,22 @@ Rotas propostas para o primeiro ciclo do Meridiano. Elas podem mudar quando a re
 
 ## T1 — Janeiro a março
 - Firmar leitura mensal, treino e blocos de estudo.
-- Definir obras do vestibular após confirmar a lista oficial.
+- Iniciar as obras obrigatórias da UEL e diagnosticar dificuldades com provas anteriores.
 - Escolher uma trilha tecnológica prioritária.
 
 ## T2 — Abril a junho
 - Manter consistência e concluir pequenos projetos práticos.
 - Aprofundar as leituras literárias e filosóficas.
+- Avançar nos conteúdos do vestibular usando a UEL como base, com prática de redação.
 - Rever o tempo dedicado ao lazer e aos estudos.
 
 ## T3 — Julho a setembro
-- Intensificar a preparação para as provas, conforme calendário oficial.
+- Concluir as leituras obrigatórias da UEL até agosto e intensificar os simulados e revisões em setembro.
 - Avaliar evolução técnica e profissional.
 
 ## T4 — Outubro a dezembro
-- Priorizar as provas nas datas efetivamente confirmadas.
+- Priorizar a UEL no fim de outubro e a preparação complementar para o ENEM conforme o calendário oficial.
 - Encerrar projetos e obras por interesse real.
 - Fazer uma retrospectiva do ano.
 
-As etapas podem ser movidas. O cronograma de provas não foi confirmado.
+As etapas podem ser movidas. A UEL publicou as datas de 31 de outubro e 1 de novembro de 2027; as etapas aplicáveis ao curso, as inscrições e o calendário do ENEM devem ser confirmados nos respectivos editais.

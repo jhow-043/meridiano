@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Sistemas distribuídos |
 | Filosofia | Crítica da existência e da moral |
-| Vestibular | A definir |
+| Vestibular | Conclusão das obras obrigatórias e análise de AmarElo |
 | Cultura | Livre |
 | Treino | A definir |
 

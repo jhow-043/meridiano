@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Bancos de dados |
 | Filosofia | Iluminismo e pensamento crítico |
-| Vestibular | A definir |
+| Vestibular | Revisão geral e avaliação do semestre |
 | Cultura | Livre |
 | Treino | A definir |
 

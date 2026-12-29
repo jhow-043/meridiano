@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Segurança da informação |
 | Filosofia | Dialética e materialismo |
-| Vestibular | A definir |
+| Vestibular | Provas anteriores da UEL e acompanhamento do edital |
 | Cultura | Livre |
 | Treino | A definir |
 

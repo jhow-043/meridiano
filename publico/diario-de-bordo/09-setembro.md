@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Cloud Computing |
 | Filosofia | Existencialismo e absurdo |
-| Vestibular | A definir |
+| Vestibular | Revisão das obras, simulados UEL e prática do formato ENEM |
 | Cultura | Livre |
 | Treino | A definir |
 

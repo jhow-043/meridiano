@@ -18,7 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Revisão e manutenção |
 | Filosofia | Revisão para o vestibular |
-| Vestibular | A definir |
+| Vestibular | Revisão final e provas da UEL |
 | Cultura | Livre |
 | Treino | A definir |
 

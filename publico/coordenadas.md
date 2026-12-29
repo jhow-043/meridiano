@@ -25,7 +25,7 @@ Construir um ano intelectualmente rico, preservar o prazer no consumo cultural, 
 | Mangás | Vagabond como prioridade, sem prazo | Volumes, arcos ou obras concluídos |
 | Tecnologia | 4 horas por semana (sugestão) | Horas de estudo e projetos |
 | Filosofia | 2 horas por semana (sugestão) | Horas e reflexões |
-| Vestibular | Preparação progressiva | Leituras oficiais, exercícios e revisões |
+| Vestibular | UEL como base; ENEM como rota complementar | Questões, redações, simulados e revisão das obras |
 | Treino | 4–5 dias por semana (sugestão a validar) | Sessões realizadas e descanso |
 
 ## Limites
