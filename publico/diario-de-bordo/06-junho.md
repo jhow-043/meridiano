@@ -16,7 +16,7 @@ tags:
 | Área | Prioridade escolhida |
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
-| Tecnologia | A definir |
+| Tecnologia | Bancos de dados |
 | Filosofia | A definir |
 | Vestibular | A definir |
 | Cultura | Livre |
