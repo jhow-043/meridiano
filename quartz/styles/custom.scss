@@ -12,3 +12,61 @@
   height: 42px;
   background: url("/meridiano/static/icon.png") center / contain no-repeat;
 }
+
+/* Estilização exclusiva do Atlas */
+body[data-slug="index"] {
+  .page-header {
+    display: none;
+  }
+
+  article h1 {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    letter-spacing: -0.04em;
+  }
+
+  article h2 {
+    border-bottom: 1px solid var(--lightgray);
+    padding-bottom: 0.6rem;
+  }
+
+  article .markdown-preview-view > .el-ul > ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+    padding: 0;
+
+    > li {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      &::marker {
+        content: "";
+      }
+
+      .list-bullet {
+        display: none;
+      }
+
+      a.internal {
+        display: block;
+        padding: 0.9rem 1rem;
+        border: 1px solid var(--lightgray);
+        border-radius: 4px;
+        background: transparent;
+        transition: all 180ms ease;
+
+        &:hover {
+          border-color: var(--secondary);
+          background: var(--highlight);
+        }
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    article .markdown-preview-view > .el-ul > ul {
+      grid-template-columns: 1fr;
+    }
+  }
+}
