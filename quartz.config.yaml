@@ -37,3 +37,15 @@ configuration:
         tertiary: "#D7A178"
         highlight: "rgba(175, 199, 151, 0.12)"
         textHighlight: "#605233"
+
+plugins:
+  - source: "@quartz-community/article-title"
+    enabled: false
+
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      title: "Mapa"
+      sort:
+        - folder
+        - name
