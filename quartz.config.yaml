@@ -4,3 +4,36 @@ configuration:
   pageTitle: "O Meridiano de Jhow"
   baseUrl: jhow-043.github.io/meridiano
   locale: pt-BR
+
+  fonts:
+    fontOrigin: selfHosted
+
+  theme:
+    typography:
+      title: Libre Baskerville
+      header: Libre Baskerville
+      body: Source Sans 3
+      code: IBM Plex Mono
+
+    colors:
+      lightMode:
+        light: "#F3EFE4"
+        lightgray: "#D8D0C0"
+        gray: "#9B9482"
+        darkgray: "#34372D"
+        dark: "#202820"
+        secondary: "#435D3F"
+        tertiary: "#8F4F32"
+        highlight: "rgba(67, 93, 63, 0.10)"
+        textHighlight: "#E5D6AF"
+
+      darkMode:
+        light: "#20251F"
+        lightgray: "#3B4638"
+        gray: "#737E69"
+        darkgray: "#E0DCCD"
+        dark: "#F2EDDD"
+        secondary: "#AFC797"
+        tertiary: "#D7A178"
+        highlight: "rgba(175, 199, 151, 0.12)"
+        textHighlight: "#605233"
