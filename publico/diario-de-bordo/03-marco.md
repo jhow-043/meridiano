@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Redes de computadores |
 | Filosofia | A arte de viver |
+| Inglês | Escuta, pronúncia e avaliação do primeiro trimestre |
 | Vestibular | Linguagens, interpretação, matemática e redação |
 | Cultura | Livre |
 | Treino | Revisar fundamentos e consistência |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

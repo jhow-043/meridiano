@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Revisão e manutenção |
 | Filosofia | Revisão para o vestibular |
+| Inglês | Manutenção da prática, conciliando o vestibular |
 | Vestibular | Revisão final e provas da UEL |
 | Cultura | Livre |
 | Treino | Preservar mobilidade e adaptar frequência à reta final do vestibular |
@@ -50,6 +51,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

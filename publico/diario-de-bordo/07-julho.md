@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Segurança da informação |
 | Filosofia | Dialética e materialismo |
+| Inglês | Inglês técnico: documentação e explicação de conceitos |
 | Vestibular | Provas anteriores da UEL e acompanhamento do edital |
 | Cultura | Livre |
 | Treino | Explorar progressões adequadas de habilidades |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Inteligência artificial |
 | Filosofia | Filosofia contemporânea |
+| Inglês | Conversação, leitura e produção de textos com autonomia |
 | Vestibular | Etapas aplicáveis da UEL e ENEM conforme o calendário oficial |
 | Cultura | Livre |
 | Treino | Retomar ou consolidar progressões conforme disponibilidade |
@@ -50,6 +51,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

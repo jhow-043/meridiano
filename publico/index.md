@@ -28,6 +28,7 @@ O Atlas é o ponto de partida para navegar pelo ciclo de 2027: formação, cultu
 - [Cultura e lazer](territorios/cultura.md)
 - [Tecnologia](territorios/tecnologia.md)
 - [Filosofia](territorios/filosofia.md)
+- [Inglês](territorios/ingles.md)
 - [Vestibular](territorios/vestibular.md)
 - [Treino e descanso](territorios/treino.md)
 

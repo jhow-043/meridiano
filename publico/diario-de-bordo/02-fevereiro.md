@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Sistemas operacionais |
 | Filosofia | Filosofia antiga |
+| Inglês | Compreensão auditiva e revisão de lacunas gramaticais |
 | Vestibular | Revisão dos erros e organização dos conteúdos prioritários |
 | Cultura | Livre |
 | Treino | Consolidar técnica e mobilidade |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

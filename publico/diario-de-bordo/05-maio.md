@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Engenharia de software |
 | Filosofia | Filosofia moderna |
+| Inglês | Expressão de opiniões e relatos de experiências |
 | Vestibular | Matemática, ciências da natureza e redação |
 | Cultura | Livre |
 | Treino | Consolidar progressões de força |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

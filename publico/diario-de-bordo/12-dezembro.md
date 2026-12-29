@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Automação e integração |
 | Filosofia | Filosofia latino-americana |
+| Inglês | Avaliação final e definição dos próximos objetivos |
 | Vestibular | Fechamento e avaliação do ciclo |
 | Cultura | Livre |
 | Treino | Revisar evolução e planejar a continuidade |
@@ -50,6 +51,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

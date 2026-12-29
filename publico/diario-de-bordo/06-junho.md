@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Bancos de dados |
 | Filosofia | Iluminismo e pensamento crítico |
+| Inglês | Leitura, escrita e avaliação da evolução do semestre |
 | Vestibular | Revisão geral e avaliação do semestre |
 | Cultura | Livre |
 | Treino | Revisar técnica, mobilidade e evolução do semestre |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

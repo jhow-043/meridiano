@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Algoritmos e estruturas de dados |
 | Filosofia | Filosofia medieval |
+| Inglês | Conversação cotidiana e vocabulário ativo |
 | Vestibular | Ciências humanas e da natureza; reforço das dificuldades |
 | Cultura | Livre |
 | Treino | Desenvolver força relativa e estabilidade |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

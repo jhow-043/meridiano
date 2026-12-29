@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Sistemas distribuídos |
 | Filosofia | Crítica da existência e da moral |
+| Inglês | Comunicação profissional e resolução de problemas |
 | Vestibular | Conclusão das obras obrigatórias e análise de AmarElo |
 | Cultura | Livre |
 | Treino | Desenvolver controle corporal e estabilidade |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Arquitetura de computadores |
 | Filosofia | Fundamentos do pensamento filosófico |
+| Inglês | Diagnóstico das quatro habilidades e definição da rotina |
 | Vestibular | Diagnóstico com prova anterior da UEL e redação |
 | Cultura | Pokémon Emerald — primeiro jogo, sem prazo de conclusão |
 | Treino | Avaliar nível inicial e iniciar fundamentos |
@@ -51,6 +52,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino

@@ -18,6 +18,7 @@ tags:
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Cloud Computing |
 | Filosofia | Existencialismo e absurdo |
+| Inglês | Simulação de entrevistas e revisão trimestral |
 | Vestibular | Revisão das obras, simulados UEL e prática do formato ENEM |
 | Cultura | Livre |
 | Treino | Manter consistência e ajustar carga ao vestibular |
@@ -50,6 +51,7 @@ Acrescente quantas linhas desejar.
 |---|---|---|
 | Tecnologia | — | — |
 | Filosofia | — | — |
+| Inglês | — | — |
 | Vestibular | — | — |
 
 ## Treino
