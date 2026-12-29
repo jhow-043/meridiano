@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Cloud Computing |
-| Filosofia | A definir |
+| Filosofia | Existencialismo e absurdo |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Redes de computadores |
-| Filosofia | A definir |
+| Filosofia | A arte de viver |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

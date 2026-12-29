@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Bancos de dados |
-| Filosofia | A definir |
+| Filosofia | Iluminismo e pensamento crítico |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

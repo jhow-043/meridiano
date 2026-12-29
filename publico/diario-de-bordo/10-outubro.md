@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Revisão e manutenção |
-| Filosofia | A definir |
+| Filosofia | Revisão para o vestibular |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

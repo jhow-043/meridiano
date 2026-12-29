@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Inteligência artificial |
-| Filosofia | A definir |
+| Filosofia | Filosofia contemporânea |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

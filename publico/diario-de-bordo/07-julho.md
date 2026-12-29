@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Segurança da informação |
-| Filosofia | A definir |
+| Filosofia | Dialética e materialismo |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

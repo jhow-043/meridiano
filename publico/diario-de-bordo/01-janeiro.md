@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Arquitetura de computadores |
-| Filosofia | A definir |
+| Filosofia | Fundamentos do pensamento filosófico |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

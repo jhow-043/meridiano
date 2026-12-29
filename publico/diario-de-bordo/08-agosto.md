@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Sistemas distribuídos |
-| Filosofia | A definir |
+| Filosofia | Crítica da existência e da moral |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

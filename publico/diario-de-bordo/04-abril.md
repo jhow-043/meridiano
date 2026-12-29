@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Algoritmos e estruturas de dados |
-| Filosofia | A definir |
+| Filosofia | Filosofia medieval |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |

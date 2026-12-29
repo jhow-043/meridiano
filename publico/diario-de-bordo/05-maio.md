@@ -17,7 +17,7 @@ tags:
 |---|---|
 | Literatura | Ver livro obrigatório abaixo |
 | Tecnologia | Engenharia de software |
-| Filosofia | A definir |
+| Filosofia | Filosofia moderna |
 | Vestibular | A definir |
 | Cultura | Livre |
 | Treino | A definir |
