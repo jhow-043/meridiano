@@ -1,0 +1,4 @@
+# Nunca versionar notas pessoais neste repositório por padrão.
+/privado/
+/.obsidian/
+/.trash/
