@@ -1,0 +1,14 @@
+.page-title a {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  line-height: 1.2;
+}
+
+.page-title a::before {
+  content: "";
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  background: url("/meridiano/static/icon.png") center / contain no-repeat;
+}
