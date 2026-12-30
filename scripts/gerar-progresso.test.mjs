@@ -62,9 +62,10 @@ test('livro extra concluído cumpre o mês, sem compensar mês seguinte', () => 
   } : {}), i + 1));
   const output = render(months);
   assert.match(output, /\*\*1 de 12 meses com leitura concluída\*\*/);
-  assert.match(output, /Janeiro.*\| 2 \| Concluído/);
-  assert.match(output, /Fevereiro.*\| 0 \| Sem registro/);
-  assert.match(output, /\| Livros \| 2 \|/);
+  assert.match(output, /Janeiro.*\*\*2 livros\*\* \*✓ Concluído\*/);
+  assert.match(output, /Fevereiro.*\*\*0 livros\*\* \*○ Sem registro\*/);
+  assert.match(output, /- Livros \*\*2\*\*/);
+  assert.match(output, /- Calistenia e mobilidade \*\*0 sessões\*\*/);
 });
 
 test('gera arquivo determinístico usando apenas os diários públicos', async () => {
