@@ -21,6 +21,7 @@ O Atlas é o ponto de partida para navegar pelo ciclo de 2027: formação, cultu
 - [Horizontes](horizontes.md)
 - [Expedições](expedicoes.md)
 - [Marcos](marcos.md)
+- [Carta de Progresso](carta-de-progresso.md)
 
 ## Territórios
 

@@ -20,6 +20,7 @@ tags:
 | Marcos | Conquistas e acontecimentos significativos |
 | Expedições | Projetos e experiências específicas |
 | Diário de bordo | Registros mensais e reflexões |
+| Carta de Progresso | Consolidação automática dos registros mensais públicos |
 | Horizontes | Aspirações de longo prazo |
 
 ## Fonte dos registros
@@ -34,6 +35,21 @@ O mês em que a atividade é concluída é o mês em que ela será registrada. O
 | Concluído | Finalizado |
 | Pausado | Interrompido temporariamente |
 | Abandonado | Não será continuado |
+
+## Registro para a Carta de Progresso
+
+A carta usa somente os 12 diários de bordo públicos. Não preencher seus números manualmente.
+
+- Livro obrigatório: marcar a caixa de conclusão, preencher o título e a data real em `AAAA-MM-DD` ou `DD/MM/AAAA`.
+- Obras extras: preencher tipo, título e data de conclusão na tabela do mês em que foram concluídas. Não repetir o livro obrigatório na tabela de extras.
+- Um mês conta como cumprido se houver ao menos um livro concluído e registrado nele, obrigatório ou extra. Nenhum livro compensa outro mês.
+- Datas inválidas ou fora do mês não entram na consolidação. Duplicatas exatas de tipo, título e data no mesmo mês são ignoradas.
+- Estudos: preencher os totais numéricos de horas (por exemplo, `4,5` ou `4.5`), sem sufixos como "h"; manter uma linha por área.
+- Treino: preencher o número inteiro de sessões realizadas, incluindo calistenia e mobilidade.
+- Campos vazios permanecem sem registro. O script exibe avisos para entradas inválidas.
+- Preservar os títulos das seções, nomes das áreas e tipos de obras usados nos diários.
+
+O GitHub Actions recalcula a carta antes de publicar o Quartz. Para atualizar o painel no Obsidian, executar `node scripts/gerar-progresso.mjs` na raiz do repositório.
 
 ## Revisão
 

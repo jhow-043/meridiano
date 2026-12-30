@@ -23,6 +23,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Testar gerador da Carta de Progresso
+        run: node --test scripts/gerar-progresso.test.mjs
+
+      - name: Atualizar Carta de Progresso
+        run: node scripts/gerar-progresso.mjs
+
       - uses: quartz-community/action@v1
         with:
           directory: publico
